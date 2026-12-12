@@ -81,16 +81,8 @@ li { margin: 0.3rem 0; }
 .hero h1 { margin-top: 1.25rem; }
 .hero .lead { max-width: 30rem; margin: 0.5rem auto 0; }
 
-.pill {
-  display: inline-block;
-  margin-top: 1.25rem;
-  padding: 0.45rem 1rem;
-  border-radius: 999px;
-  border: 1px solid var(--line);
-  background: var(--card);
-  color: var(--muted);
-  font-size: 0.92rem;
-}
+.store-badge { display: inline-block; margin-top: 1.5rem; }
+.hero .store-badge img { display: block; width: auto; height: 50px; border-radius: 0; box-shadow: none; }
 
 .summary {
   margin: 1.5rem 0;
